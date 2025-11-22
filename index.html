@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Epoxi Design – Kézzel készült gyantás termékek</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">
+        <span class="logo-mark">E</span>
+        <span class="logo-text">Epoxi Design</span>
+      </div>
+      <nav class="nav">
+        <a href="#hero">Főoldal</a>
+        <a href="#products">Termékek</a>
+        <a href="#about">Rólunk</a>
+        <a href="#contact">Kapcsolat</a>
+      </nav>
+
+      <button class="cart-btn" id="cartButton" aria-label="Kosár">
+        🛒
+        <span class="cart-count" id="cartCount">0</span>
+        <div class="balance-display" id="balanceDisplay">
+          Egyenleg: 500 000 Ft
+        </div>
+      </button>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menü">☰</button>
+    </header>
+
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1>Epoxi gyantás egyedi termékek</h1>
+        <p>
+          Asztalok, ékszerek és dekorációk, mindegyik egyedi, mint a gyanta
+          mintázata.
+        </p>
+        <a href="#products" class="btn-primary">Fedezd fel a kollekciót</a>
+      </div>
+      <div class="hero-image">
+        <!-- IDE JÖHET EGY FŐKÉP -->
+        <img src="img/hero.png" alt="Epoxi gyantás asztal" />
+      </div>
+    </section>
+
+    <section class="filter-bar">
+      <div class="filter-inner">
+        <span>Szűrés kategória szerint:</span>
+        <button class="filter-btn active" data-filter="all">Mind</button>
+        <button class="filter-btn" data-filter="asztal">Asztalok</button>
+        <button class="filter-btn" data-filter="ekszer">Ékszerek</button>
+        <button class="filter-btn" data-filter="dekor">Dekor</button>
+      </div>
+    </section>
+
+    <main>
+      <section class="products" id="products">
+        <h2>Termékeink</h2>
+        <p class="section-subtitle">
+          Válogatott epoxi gyantás darabok, dísznek vagy mindennapi használatra.
+        </p>
+
+        <div class="product-grid">
+          <!-- TERMÉK 1 -->
+          <article class="product-card" data-category="asztal">
+            <div class="product-image">
+              <img src="img/table_01.jpg" alt="Epoxi gyantás dohányzóasztal" onclick="" />
+            </div>
+            <div class="product-content">
+              <h3>Óceán-hatású dohányzóasztal</h3>
+              <p class="product-desc">
+                Kézzel készült, valódi fa és kék epoxi gyanta kombinációja,
+                óceánhullám mintával.
+              </p>
+              <div class="product-meta">
+                <span class="price">89 900 Ft</span>
+                <button
+                  class="btn-secondary btn-details"
+                  data-name="Óceán-hatású dohányzóasztal"
+                  data-content="Ez egy óceán hatású dohányzóasztal"
+                >
+                  Részletek
+                </button>
+                <button
+                  class="btn-primary btn-add-cart"
+                  data-id="1"
+                  data-name="Óceán-hatású dohányzóasztal"
+                  data-price="89900"
+                >
+                  Kosárba
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- TERMÉK 2 -->
+          <article class="product-card" data-category="asztal">
+            <div class="product-image">
+              <img src="img/table_02.png" alt="Epoxi gyantás étkezőasztal" />
+            </div>
+            <div class="product-content">
+              <h3>Folyó-gyantás étkezőasztal</h3>
+              <p class="product-desc">
+                Masszív tölgyfa lappal, türkiz epoxi “folyóval”, modern,
+                minimalista enteriőrbe.
+              </p>
+              <div class="product-meta">
+                <span class="price">159 000 Ft</span>
+                <button
+                  class="btn-secondary btn-details"
+                  data-name="Folyó-gyantás étkezőasztal"
+                  data-content="Ez egy Folyó-gyantás étkezőasztal"
+                >
+                  Részletek
+                </button>
+                <button
+                  class="btn-primary btn-add-cart"
+                  data-id="2"
+                  data-name="Folyó-gyantás étkezőasztal"
+                  data-price="159000"
+                >
+                  Kosárba
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- TERMÉK 3 -->
+          <article class="product-card" data-category="ekszer">
+            <div class="product-image">
+              <img src="img/item_01.jpg" alt="Epoxi gyantás medál" />
+            </div>
+            <div class="product-content">
+              <h3>Kristályos nyaklánc</h3>
+              <p class="product-desc">
+                Valódi, kristályból készült, áttetsző medál, fekete színű bőr
+                hatású lánccal.
+              </p>
+              <div class="product-meta">
+                <span class="price">7 900 Ft</span>
+                <button
+                  class="btn-secondary btn-details"
+                  data-name="Kristályos gyanta medál"
+                  data-content="Ez egy epoxi gyantás, virág mintás nyaklánc"
+                >
+                  Részletek
+                </button>
+                <button
+                  class="btn-primary btn-add-cart"
+                  data-id="3"
+                  data-name="Kristályos nyaklánc"
+                  data-price="7900"
+                >
+                  Kosárba
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- TERMÉK 4 -->
+          <article class="product-card" data-category="ekszer">
+            <div class="product-image">
+              <img src="img/item_02.jpg" alt="Epoxi gyantás medál" />
+            </div>
+            <div class="product-content">
+              <h3>Virág mintás nyaklánc</h3>
+              <p class="product-desc">
+                Könnyű, elegáns gyantás nyaklánc, áttetsző medál, fekete színű
+                bőr hatású lánccal.
+              </p>
+              <div class="product-meta">
+                <span class="price">5 500 Ft</span>
+                <button
+                  class="btn-secondary btn-details"
+                  data-name="Virágos nyaklánc"
+                  data-content="Ez egy epoxi gyantás, virág mintás nyaklánc"
+                >
+                  Részletek
+                </button>
+                <button
+                  class="btn-primary btn-add-cart"
+                  data-id="4"
+                  data-name="Virág mintás nyaklánc"
+                  data-price="5500"
+                >
+                  Kosárba
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- TERMÉK 5 -->
+          <article class="product-card" data-category="dekor">
+            <div class="product-image">
+              <img src="img/item_03.jpg" alt="Epoxi gyantás medál" />
+            </div>
+            <div class="product-content">
+              <h3>Virág mintás nyaklánc</h3>
+              <p class="product-desc">
+                Könnyű, elegáns gyantás nyaklánc, áttetsző medál, fekete színű
+                bőr hatású lánccal.
+              </p>
+              <div class="product-meta">
+                <span class="price">5 500 Ft</span>
+                <button
+                  class="btn-secondary btn-details"
+                  data-name="Virágos nyaklánc"
+                  data-content="Ez egy epoxi gyantás, virág mintás nyaklánc"
+                >
+                  Részletek
+                </button>
+                <button
+                  class="btn-primary btn-add-cart"
+                  data-id="5"
+                  data-name="Virág mintás nyaklánc dekor"
+                  data-price="5500"
+                >
+                  Kosárba
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- TERMÉK 6 -->
+          <article class="product-card" data-category="dekor">
+            <div class="product-image">
+              <img src="img/item_04.jpg" alt="Epoxi gyantás kulcstartó" />
+            </div>
+            <div class="product-content">
+              <h3>Epoxi gyantás kulcstartó</h3>
+              <p class="product-desc">
+                Színes márványhatású, epoxi kulcstartó, aranyszínű lánccal.
+              </p>
+              <div class="product-meta">
+                <span class="price">2 800 Ft</span>
+                <button
+                  class="btn-secondary btn-details"
+                  data-name="Epoxi gyantás kulcstartó"
+                  data-content="Ez egy epoxi gyantás kulcstartó"
+                >
+                  Részletek
+                </button>
+                <button
+                  class="btn-primary btn-add-cart"
+                  data-id="6"
+                  data-name="Epoxi gyantás kulcstartó (arany lánc)"
+                  data-price="2800"
+                >
+                  Kosárba
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- TERMÉK 7 -->
+          <article class="product-card" data-category="dekor">
+            <div class="product-image">
+              <img src="img/item_05.jpg" alt="Epoxi gyantás kulcstartó" />
+            </div>
+            <div class="product-content">
+              <h3>Epoxi gyantás kulcstartó</h3>
+              <p class="product-desc">
+                Színes márványhatású, epoxi kulcstartó, ezüstszínű lánccal.
+              </p>
+              <div class="product-meta">
+                <span class="price">2 800 Ft</span>
+                <button
+                  class="btn-secondary btn-details"
+                  data-name="Epoxi gyantás kulcstartó"
+                  data-content="Ez egy epoxi gyantás kulcstartó"
+                >
+                  Részletek
+                </button>
+                <button
+                  class="btn-primary btn-add-cart"
+                  data-id="7"
+                  data-name="Epoxi gyantás kulcstartó (ezüst lánc)"
+                  data-price="2800"
+                >
+                  Kosárba
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-inner">
+          <div class="about-text">
+            <h2>Rólunk</h2>
+            <p>
+              Az Epoxi Design műhelyben minden darab egyedi. Kis szériás, kézzel
+              készült epoxi gyantás termékeket készítünk, különös figyelemmel az
+              anyagokra, a részletekre és a tartósságra.
+            </p>
+            <p>
+              Minden projekt egy ötlettel kezdődik: egy kedvenc színnel,
+              textúrával vagy emlékkel, amit gyantába zárunk, hogy hosszú éveken
+              át veled maradjon.
+            </p>
+          </div>
+          <div class="about-image">
+            <img src="img/muhely.jpg" alt="Epoxi gyanta műhely" />
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <h2>Kapcsolat</h2>
+        <p class="section-subtitle">
+          Ha kérdésed van a termékekkel kapcsolatban, írj nekünk bátran!
+        </p>
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Név</label>
+            <input type="text" id="name" placeholder="Add meg a neved" />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="valami@pelda.hu" />
+          </div>
+          <div class="form-group">
+            <label for="message">Üzenet</label>
+            <textarea
+              id="message"
+              rows="4"
+              placeholder="Miben segíthetünk?"
+            ></textarea>
+          </div>
+          <button type="button" class="btn-primary">
+            Üzenet küldése (demo)
+          </button>
+          <p class="form-note">
+            * Ez egy bemutató oldal, az űrlap nem küld valós e-mailt.
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2025 Epoxi Design – Egyetemi beadandó mintaprojekt</p>
+    </footer>
+
+    <!-- Egyszerű “Részletek” modal -->
+    <div class="modal" id="detailsModal">
+      <div class="modal-backdrop" id="modalBackdrop"></div>
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose">×</button>
+        <h3 id="modalTitle">Termék neve</h3>
+        <p id="modalContent">
+          Itt leírhatod részletesebben a terméket, az elkészítés folyamatát, a
+          felhasznált anyagokat vagy az ápolási útmutatót. Ez csak demo szöveg,
+          a beadandóban nyugodtan átírhatod.
+        </p>
+      </div>
+    </div>
+
+    <!-- Kosár modal -->
+    <div class="modal" id="cartModal">
+      <div class="modal-backdrop" id="cartBackdrop"></div>
+      <div class="modal-content cart-content">
+        <button class="modal-close" id="cartClose">×</button>
+        <h3>Kosár</h3>
+        <div class="cart-items" id="cartItems">
+          <p class="cart-empty">A kosár jelenleg üres.</p>
+        </div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <div class="cart-total-row">
+              <span>Összesen: </span>
+              <span id="cartTotal">0 Ft</span><br />
+            </div>
+            <div class="cart-total-row">
+              <span>Kedvezménnyel: </span>
+              <span id="cartTotalDiscounted">0 Ft</span><br />
+            </div>
+            <div>
+              <div class="cart-total-row">
+                <span>Egyenleg:</span>
+              </div>
+              <div class="cart-total-row">
+                <span class="cart-total-balance" id="balanceAfterPurchase"
+                  >0 Ft</span
+                >
+              </div>
+            </div>
+          </div>
+          <div class="cart-actions">
+            <button class="btn-secondary" id="applyDiscount">
+              Kedvezmény érvényesítése
+            </button>
+            <button class="btn-secondary" id="cartClear">Kosár ürítése</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
